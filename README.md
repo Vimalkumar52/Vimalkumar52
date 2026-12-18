@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Fees management system**
 
-- 📫 How to reach me **www.vimalvk52@gmail.com**
+- 📫 How to reach me **vimalkumar.jpn@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
